@@ -176,18 +176,18 @@ function construirHtmlCorreo({ codigo, paymentId, nombre }) {
 
               <h3 style="margin:24px 0 10px 0;font-size:16px;color:#121c19;">¿Cómo usar tu código en tus dispositivos?</h3>
               <ol style="margin:0 0 24px 0;padding-left:20px;color:#3d291e;">
-                <li style="margin-bottom:8px;">Entra a <a href="https://biblioteca-digital-eight.vercel.app" style="color:#8c6218;font-weight:600;text-decoration:underline;">Libractiva</a> desde tu navegador.</li>
+                <li style="margin-bottom:8px;">Entra a <a href="https://libractiva.com" style="color:#8c6218;font-weight:600;text-decoration:underline;">Libractiva</a> desde tu navegador.</li>
                 <li style="margin-bottom:8px;">Haz clic en el botón <strong>«Activar Acceso»</strong> en la parte superior.</li>
                 <li style="margin-bottom:8px;">Escribe tu código <strong>${escapeHtml(codigo)}</strong> y pulsa <strong>«Verificar código»</strong>.</li>
               </ol>
 
               <div style="text-align:center;margin:28px 0 18px 0;">
-                <a href="https://biblioteca-digital-eight.vercel.app" style="display:inline-block;background:linear-gradient(135deg,#d4a359 0%,#9e6f21 100%);color:#121c19;font-weight:700;text-decoration:none;padding:13px 28px;border-radius:8px;font-size:15px;">Ir a Libractiva y comenzar a leer</a>
+                <a href="https://libractiva.com" style="display:inline-block;background:linear-gradient(135deg,#d4a359 0%,#9e6f21 100%);color:#121c19;font-weight:700;text-decoration:none;padding:13px 28px;border-radius:8px;font-size:15px;">Ir a Libractiva y comenzar a leer</a>
               </div>
 
               <p style="margin:20px 0 0 0;font-size:13px;color:#6e5a4f;border-top:1px solid #e6dec8;padding-top:16px;">
                 Folio de operación Mercado Pago: <strong>#${escapeHtml(String(paymentId || ''))}</strong><br/>
-                Guarda este correo como respaldo. Si tienes cualquier duda, responde directamente a este mensaje (<a href="mailto:contacto.libractiva@gmail.com" style="color:#8c6218;">contacto.libractiva@gmail.com</a>) o escríbenos por WhatsApp al <strong>+52 481 128 9106</strong>.
+                Guarda este correo como respaldo. Si tienes cualquier duda, escríbenos a <a href="mailto:contacto@libractiva.com" style="color:#8c6218;">contacto@libractiva.com</a> o por WhatsApp al <strong>+52 481 128 9106</strong>.
               </p>
             </td>
           </tr>

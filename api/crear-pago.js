@@ -17,7 +17,7 @@ function obtenerBaseUrl(req) {
     const proto = host.includes('localhost') || host.includes('127.0.0.1') ? 'http' : 'https';
     return `${proto}://${host}`;
   }
-  return 'https://biblioteca-digital-eight.vercel.app';
+  return 'https://libractiva.com';
 }
 
 module.exports = async function handler(req, res) {

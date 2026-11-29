@@ -140,7 +140,7 @@ module.exports = async function handler(req, res) {
     if (dispositivos.length >= limite) {
       return res.status(403).json({
         valido: false,
-        error: `Este código de acceso ya está activo en el límite de ${limite} dispositivos. Si tienes problemas, contacta a contacto.libractiva@gmail.com.`
+        error: `Este código de acceso ya está activo en el límite de ${limite} dispositivos. Si tienes problemas, contacta a contacto@libractiva.com.`
       });
     }
 
