@@ -272,10 +272,10 @@ body {
   font-family: var(--fuente-cuerpo);
   font-size: 0.76rem;
   color: rgba(236, 217, 198, 0.85);
-  line-height: 1.2;
+  line-height: 1.3;
   margin-top: -0.2rem;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
-  white-space: nowrap;
+  max-width: 270px;
 }
 
 .hero-propuesta-valor strong {
@@ -493,9 +493,10 @@ body {
   grid-row: 2;
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.65rem 0.8rem;
   margin-top: 0;
   width: 100%;
 }
@@ -2640,6 +2641,7 @@ footer {
     text-align: center;
     justify-self: center;
     white-space: normal;
+    max-width: none;
   }
 
   .hero-buscador-caja {
@@ -2856,11 +2858,14 @@ footer {
 
   .hero-acciones {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 0.55rem;
     width: 100%;
   }
 
-  .btn-ia-trigger {
+  .btn-ia-trigger,
+  .btn-hero-whatsapp {
     justify-content: center;
     padding: 0.55rem 1.0rem;
     font-size: 0.85rem;
@@ -6519,7 +6524,7 @@ input,
   border: 1px solid var(--borde);
   border-radius: 14px;
   padding: 0.9rem 1rem;
-  margin-bottom: 1.3rem;
+  margin-bottom: 0;
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
@@ -6907,4 +6912,179 @@ input,
   .bottom-nav-movil {
     display: none !important;
   }
+}
+
+/* ════════════════════════════════════════════════════════
+   MEJORAS DE CONVERSIÓN Y RECOMENDADOR DIRECTO (NOV 2026)
+   ════════════════════════════════════════════════════════ */
+/* Botón WhatsApp secundario en Hero */
+.btn-hero-whatsapp {
+  text-decoration: none;
+  border-color: rgba(61, 178, 155, 0.45);
+  background: rgba(27, 116, 84, 0.22);
+  color: #f3eadc;
+}
+
+.btn-hero-whatsapp:hover {
+  background: rgba(27, 116, 84, 0.42);
+  border-color: var(--dorado-claro);
+  color: #ffffff;
+}
+
+/* Bloque WhatsApp / Transferencia SPEI dentro del Modal Compra */
+.compra-whatsapp-caja {
+  margin-top: -0.6rem;
+  margin-bottom: 1.5rem;
+  padding: 0.95rem 1rem;
+  border-radius: var(--radio);
+  background: rgba(27, 116, 84, 0.08);
+  border: 1px solid rgba(27, 116, 84, 0.28);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.compra-whatsapp-texto {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  color: var(--texto-medio);
+  margin: 0;
+  line-height: 1.45;
+}
+
+.btn-whatsapp-compra {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0.68rem 1rem;
+  border-radius: var(--radio);
+  background: #1b7454;
+  color: #ffffff !important;
+  font-family: var(--fuente-ui);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 3px 10px rgba(27, 116, 84, 0.24);
+}
+
+.btn-whatsapp-compra:hover {
+  background: #14583f;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(27, 116, 84, 0.34);
+}
+
+/* Botón flotante discreto de WhatsApp (esquina inferior izquierda) */
+.btn-whatsapp-flotante {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  z-index: 94;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: #14583f;
+  color: #fffaf2 !important;
+  border: 1.5px solid rgba(212, 169, 74, 0.55);
+  font-family: var(--fuente-ui);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 18px rgba(10, 32, 26, 0.32);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-whatsapp-flotante:hover {
+  background: #1b7454;
+  transform: translateY(-2px);
+  border-color: var(--dorado-claro);
+  box-shadow: 0 6px 22px rgba(10, 32, 26, 0.42);
+}
+
+@media (max-width: 768px) {
+  .btn-whatsapp-flotante {
+    bottom: 4.35rem;
+    left: 0.85rem;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.78rem;
+  }
+}
+
+/* Modal IA: consulta directa arriba + chips de ejemplo + preguntas colapsables */
+.ia-consulta-directa {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ia-ejemplos-fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.ia-prompt-chip {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--borde);
+  background: var(--fondo);
+  color: var(--texto-medio);
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.ia-prompt-chip:hover {
+  border-color: var(--teal-medio);
+  background: var(--teal-suave);
+  color: var(--teal-profundo);
+}
+
+.ia-guiado-details {
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background: var(--fondo);
+  padding: 0.7rem 0.9rem;
+}
+
+.ia-guiado-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--texto-medio);
+}
+
+.ia-guiado-summary::-webkit-details-marker {
+  display: none;
+}
+
+.ia-guiado-details[open] .ia-guiado-summary {
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--borde-suave);
+  color: var(--teal-profundo);
+}
+
+.ia-guiado-details[open] .ia-guiado-summary svg {
+  transform: rotate(180deg);
+}
+
+.ia-guiado-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
 }

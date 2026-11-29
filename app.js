@@ -446,13 +446,19 @@ function mostrarSkeletons() {
 }
 
 // ── CARGAR LIBROS AL INICIAR ──
+if (window.lucide) lucide.createIcons();
 mostrarSkeletons();
+const reqLibros = window.__librosFetch || fetch('libros.json?v=15');
+const reqColecciones = window.__coleccionesFetch || fetch('colecciones.json?v=5');
+window.__librosFetch = null;
+window.__coleccionesFetch = null;
+
 Promise.all([
-  fetch('libros.json?v=15').then(r => {
+  reqLibros.then(r => {
     if (!r.ok) throw new Error(`Error HTTP al cargar libros: ${r.status}`);
     return r.json();
   }),
-  fetch('colecciones.json?v=5').then(r => {
+  reqColecciones.then(r => {
     if (!r.ok) throw new Error(`Error HTTP al cargar colecciones: ${r.status}`);
     return r.json();
   })
@@ -2735,7 +2741,19 @@ function cerrarModalIA() {
 function volverAPreguntas() {
   mostrarPaso('ia-preguntas');
   document.querySelectorAll('.opcion-btn').forEach(b => b.classList.remove('seleccionado'));
-  document.getElementById('ia-tema').value = '';
+  const inputTema = document.getElementById('ia-tema');
+  if (inputTema) {
+    inputTema.value = '';
+    inputTema.classList.remove('campo-incompleto');
+  }
+  const msgGlobal = document.getElementById('ia-validacion-global');
+  if (msgGlobal) {
+    msgGlobal.style.display = 'none';
+    msgGlobal.textContent = '';
+  }
+  const detailsGuiado = document.getElementById('iaGuiadoDetails');
+  if (detailsGuiado) detailsGuiado.open = false;
+
   iaSeleccion.estado   = null;
   iaSeleccion.tiempo   = null;
   iaSeleccion.objetivo = null;
@@ -2759,44 +2777,33 @@ function mostrarPaso(idActivo) {
 
 // ── Pedir recomendación a la API ──
 async function pedirRecomendacion() {
-  const camposFaltantes = [];
-  
-  ['estado', 'tiempo', 'objetivo'].forEach(grupo => {
-    const contenedor = document.getElementById(`opciones-${grupo}`);
-    if (!contenedor) return;
-    const mensajeExistente = contenedor.parentElement.querySelector('.validacion-msg');
-    
-    if (!iaSeleccion[grupo]) {
-      camposFaltantes.push(grupo);
-      contenedor.classList.add('campo-incompleto');
-      
-      // Agregar mensaje de validación si no existe
-      if (!mensajeExistente) {
-        const msg = document.createElement('span');
-        msg.className = 'validacion-msg';
-        msg.textContent = 'Selecciona una opción';
-        contenedor.parentElement.appendChild(msg);
-      }
-      
-      setTimeout(() => {
-        contenedor.classList.remove('campo-incompleto');
-        const msg = contenedor.parentElement.querySelector('.validacion-msg');
-        if (msg) msg.remove();
-      }, 3000);
-    } else {
-      if (mensajeExistente) mensajeExistente.remove();
-      contenedor.classList.remove('campo-incompleto');
-    }
-  });
-
-  if (camposFaltantes.length > 0) {
-    // Scroll al primer campo incompleto
-    const primerCampo = document.getElementById(`opciones-${camposFaltantes[0]}`);
-    primerCampo?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  if (agotoUsosIA()) {
+    cerrarModalIA();
+    mostrarModalLimiteIA();
     return;
   }
 
-  const tema = document.getElementById('ia-tema').value.trim();
+  const inputTema = document.getElementById('ia-tema');
+  const tema = inputTema ? inputTema.value.trim() : '';
+  const msgGlobal = document.getElementById('ia-validacion-global');
+  const tieneAlgoGuiado = Boolean(iaSeleccion.estado || iaSeleccion.tiempo || iaSeleccion.objetivo);
+
+  if (!tema && !tieneAlgoGuiado) {
+    if (inputTema) {
+      inputTema.classList.add('campo-incompleto');
+      inputTema.focus();
+      setTimeout(() => inputTema.classList.remove('campo-incompleto'), 3000);
+    }
+    if (msgGlobal) {
+      msgGlobal.textContent = 'Escribe qué te gustaría leer o elige una opción rápida.';
+      msgGlobal.style.display = 'block';
+      setTimeout(() => { msgGlobal.style.display = 'none'; }, 3500);
+    }
+    return;
+  }
+
+  if (msgGlobal) msgGlobal.style.display = 'none';
+  inputTema?.classList.remove('campo-incompleto');
 
   mostrarPaso('ia-cargando');
   document.querySelector('#modalIA .modal-panel').scrollTop = 0;
@@ -3336,10 +3343,33 @@ function registrarEventos() {
     }
   });
 
-  // Modal IA — acciones
+  // Modal IA — acciones, consulta rápida por Enter y chips de ejemplo
   el('btnRecomendar')?.addEventListener('click', pedirRecomendacion);
   el('btnVolverIntentar')?.addEventListener('click', volverAPreguntas);
   el('btnVolverError')?.addEventListener('click', volverAPreguntas);
+  el('ia-tema')?.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      pedirRecomendacion();
+    }
+  });
+  document.querySelectorAll('.ia-prompt-chip[data-prompt]').forEach(chip => {
+    chip.addEventListener('click', () => {
+      const inputTema = document.getElementById('ia-tema');
+      if (inputTema) inputTema.value = chip.dataset.prompt || '';
+      pedirRecomendacion();
+    });
+  });
+
+  // Medición de contactos por WhatsApp en Meta Pixel
+  document.addEventListener('click', (e) => {
+    const waLink = e.target.closest('a[href*="wa.me/"]');
+    if (waLink) {
+      trackMetaEvent('Contact', {
+        content_name: waLink.id || 'whatsapp_link'
+      });
+    }
+  });
 
   // Botones de vista
   el('btnVistaGrid')?.addEventListener('click', () => cambiarVista('grid'));

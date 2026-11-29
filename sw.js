@@ -1,10 +1,10 @@
-const CACHE_NAME = 'libractiva-v41';
+const CACHE_NAME = 'libractiva-v42';
 const CACHE_ASSETS = [
   '/',
   '/libros.json',
   '/colecciones.json',
-  '/style.css?v=52',
-  '/app.js?v=54',
+  '/style.css?v=53',
+  '/app.js?v=55',
   '/lucide.min.js',
   '/manifest.json',
   '/favicon.ico',

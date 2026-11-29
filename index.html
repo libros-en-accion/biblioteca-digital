@@ -35,12 +35,23 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="manifest" href="manifest.json" />
 
-  <!-- Fuentes: Playfair Display, EB Garamond, DM Sans -->
+  <!-- Fuentes: Playfair Display, EB Garamond, DM Sans (carga asíncrona sin bloquear el pintado) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
   <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" /></noscript>
+
+  <!-- Precarga paralela del catálogo antes de parsear JS -->
+  <script>
+  try {
+    window.__librosFetch = fetch('libros.json?v=15');
+    window.__coleccionesFetch = fetch('colecciones.json?v=5');
+    window.__librosFetch.catch(function () {});
+    window.__coleccionesFetch.catch(function () {});
+  } catch (e) {}
+  </script>
 
   <!-- SEO: Structured Data (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -73,7 +84,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="style.css?v=52" />
+  <link rel="stylesheet" href="style.css?v=53" />
 
   <!-- Meta Pixel Code -->
   <script>
@@ -136,15 +147,18 @@
 
       <!-- Propuesta de Valor Compacta -->
       <p class="hero-propuesta-valor">
-        +3,000 libros · Recomendaciones con IA · $100 único pago
+        +3,000 obras · Crecimiento semanal y a solicitud · $100 único pago
       </p>
 
-      <!-- Fila Inferior: CTA Principal de Descubrimiento (Centrado y Protagonista) -->
+      <!-- Fila Inferior: CTA Principal de Descubrimiento + WhatsApp Directo -->
       <div class="hero-acciones">
         <button id="btnAbrirIA" class="btn-ia-trigger" aria-label="Pedir recomendación de lectura">
           <span class="btn-ia-icono"><i data-lucide="book-open"></i></span>
           ¿Qué debería leer hoy?
         </button>
+        <a href="https://wa.me/524811289106?text=Hola%20Libractiva%2C%20quisiera%20preguntar%20por%20un%20libro%20o%20pedir%20uno%20para%20el%20cat%C3%A1logo." target="_blank" rel="noopener" class="btn-azar btn-hero-whatsapp" id="btnHeroWhatsapp" aria-label="Pedir un libro o preguntar por WhatsApp">
+          <i data-lucide="message-circle" class="icono-sm"></i> Pedir libro / WhatsApp
+        </a>
       </div>
     </div>
     <div class="hero-linea-inferior"></div>
@@ -349,8 +363,15 @@
     </div>
   </div>
 
-  <!-- ═══ GRID DE LIBROS ═══ -->
-  <main id="galeria" class="galeria"></main>
+  <!-- ═══ GRID DE LIBROS (esqueleto inicial mientras carga el catálogo) ═══ -->
+  <main id="galeria" class="galeria">
+    <div class="tarjeta skeleton-tarjeta" aria-hidden="true"><div class="skeleton skeleton-portada"></div><div class="tarjeta-info"><div class="skeleton skeleton-badge"></div><div class="skeleton skeleton-titulo"></div><div class="skeleton skeleton-autor"></div><div class="skeleton skeleton-btn"></div></div></div>
+    <div class="tarjeta skeleton-tarjeta" aria-hidden="true"><div class="skeleton skeleton-portada"></div><div class="tarjeta-info"><div class="skeleton skeleton-badge"></div><div class="skeleton skeleton-titulo"></div><div class="skeleton skeleton-autor"></div><div class="skeleton skeleton-btn"></div></div></div>
+    <div class="tarjeta skeleton-tarjeta" aria-hidden="true"><div class="skeleton skeleton-portada"></div><div class="tarjeta-info"><div class="skeleton skeleton-badge"></div><div class="skeleton skeleton-titulo"></div><div class="skeleton skeleton-autor"></div><div class="skeleton skeleton-btn"></div></div></div>
+    <div class="tarjeta skeleton-tarjeta" aria-hidden="true"><div class="skeleton skeleton-portada"></div><div class="tarjeta-info"><div class="skeleton skeleton-badge"></div><div class="skeleton skeleton-titulo"></div><div class="skeleton skeleton-autor"></div><div class="skeleton skeleton-btn"></div></div></div>
+    <div class="tarjeta skeleton-tarjeta" aria-hidden="true"><div class="skeleton skeleton-portada"></div><div class="tarjeta-info"><div class="skeleton skeleton-badge"></div><div class="skeleton skeleton-titulo"></div><div class="skeleton skeleton-autor"></div><div class="skeleton skeleton-btn"></div></div></div>
+    <div class="tarjeta skeleton-tarjeta" aria-hidden="true"><div class="skeleton skeleton-portada"></div><div class="tarjeta-info"><div class="skeleton skeleton-badge"></div><div class="skeleton skeleton-titulo"></div><div class="skeleton skeleton-autor"></div><div class="skeleton skeleton-btn"></div></div></div>
+  </main>
 
   <!-- ═══ SIN RESULTADOS ═══ -->
   <div id="sinResultados" class="sin-resultados" style="display:none">
@@ -461,16 +482,30 @@
       <div class="modal-header">
         <div class="modal-ornamento"><i data-lucide="compass" class="icono-xs"></i> Asistente de lectura</div>
         <h2 class="modal-titulo">¿Qué debería leer hoy?</h2>
-        <p class="modal-subtitulo">Responde cuatro preguntas y la IA elegirá tres libros perfectos para ti.</p>
+        <p class="modal-subtitulo">Escribe qué buscas o cómo te sientes y la IA elegirá tres libros para ti.</p>
         <span id="ia-usos-badge" class="ia-usos-badge" style="display:none"></span>
         <button id="btnCerrarIA" class="modal-cerrar" aria-label="Cerrar"><i data-lucide="x"></i></button>
       </div>
 
-      <!-- Paso 1: Preguntas -->
+      <!-- Paso 1: Consulta directa + Atajos + Preguntas guiadas opcionales -->
       <div id="ia-preguntas" class="modal-body">
+        <div class="ia-consulta-directa">
+          <label for="ia-tema" class="pregunta-label">
+            <span class="pregunta-num"><i data-lucide="sparkles" class="icono-xs"></i></span>
+            Cuéntale a la IA qué quieres leer hoy
+          </label>
+          <input type="text" id="ia-tema" class="ia-input-tema" placeholder="Ej: Dejar de sobrepensar en las noches, thriller corto, finanzas..." aria-label="Describe qué libro buscas o cómo te sientes" />
+          <div class="ia-ejemplos-fila" aria-label="Ejemplos rápidos">
+            <button type="button" class="ia-prompt-chip" data-prompt="Libros para dejar de sobrepensar en las noches y calmar la ansiedad">🧠 Dejar de sobrepensar</button>
+            <button type="button" class="ia-prompt-chip" data-prompt="Thriller de misterio corto que me atrape desde la primera página">🔍 Thriller que atrape</button>
+            <button type="button" class="ia-prompt-chip" data-prompt="Libros prácticos de autoestima, límites sanos y hábitos">🌱 Autoestima y hábitos</button>
+          </div>
+          <span id="ia-validacion-global" class="validacion-msg" style="display:none"></span>
+        </div>
+
         <!-- Atajos de Descubrimiento Inmediato -->
         <div class="ia-atajos-contenedor">
-          <span class="ia-atajos-titulo"><i data-lucide="zap" class="icono-xs"></i> ¿Prefieres un atajo directo?</span>
+          <span class="ia-atajos-titulo"><i data-lucide="zap" class="icono-xs"></i> Atajos instantáneos</span>
           <div class="ia-atajos-grid">
             <button type="button" id="btnAtajoAzar" class="ia-atajo-btn" title="Elegir un libro al azar">
               <i data-lucide="dices" class="icono-sm"></i>
@@ -485,47 +520,47 @@
               <span>🧠 Para reflexionar</span>
             </button>
           </div>
-          <div class="ia-atajos-divisor">
-            <span>O responde estas preguntas guiadas</span>
-          </div>
         </div>
 
-        <div class="pregunta-grupo">
-          <label class="pregunta-label"><span class="pregunta-num">01</span> ¿Cuál es tu estado de ánimo hoy?</label>
-          <div class="opciones-grid" id="opciones-estado">
-            <button class="opcion-btn" data-valor="Curioso y con energía" data-grupo="estado">🌟 Curioso y con energía</button>
-            <button class="opcion-btn" data-valor="Melancólico o reflexivo" data-grupo="estado">🌧 Melancólico</button>
-            <button class="opcion-btn" data-valor="Tranquilo y relajado" data-grupo="estado">🍃 Tranquilo</button>
-            <button class="opcion-btn" data-valor="Ansioso o estresado" data-grupo="estado">🌀 Estresado</button>
-            <button class="opcion-btn" data-valor="Aventurero y sin miedo" data-grupo="estado">⚡ Aventurero</button>
-            <button class="opcion-btn" data-valor="Nostálgico o sentimental" data-grupo="estado">🕯 Nostálgico</button>
-          </div>
-        </div>
+        <details id="iaGuiadoDetails" class="ia-guiado-details">
+          <summary class="ia-guiado-summary">
+            <span>O personaliza por ánimo, tiempo y objetivo (opcional)</span>
+            <i data-lucide="chevron-down" class="icono-xs"></i>
+          </summary>
+          <div class="ia-guiado-contenido">
+            <div class="pregunta-grupo">
+              <label class="pregunta-label"><span class="pregunta-num">01</span> ¿Cuál es tu estado de ánimo hoy?</label>
+              <div class="opciones-grid" id="opciones-estado">
+                <button class="opcion-btn" data-valor="Curioso y con energía" data-grupo="estado">🌟 Curioso y con energía</button>
+                <button class="opcion-btn" data-valor="Melancólico o reflexivo" data-grupo="estado">🌧 Melancólico</button>
+                <button class="opcion-btn" data-valor="Tranquilo y relajado" data-grupo="estado">🍃 Tranquilo</button>
+                <button class="opcion-btn" data-valor="Ansioso o estresado" data-grupo="estado">🌀 Estresado</button>
+                <button class="opcion-btn" data-valor="Aventurero y sin miedo" data-grupo="estado">⚡ Aventurero</button>
+                <button class="opcion-btn" data-valor="Nostálgico o sentimental" data-grupo="estado">🕯 Nostálgico</button>
+              </div>
+            </div>
 
-        <div class="pregunta-grupo">
-          <label class="pregunta-label"><span class="pregunta-num">02</span> ¿Cuánto tiempo tienes para leer?</label>
-          <div class="opciones-grid" id="opciones-tiempo">
-            <button class="opcion-btn" data-valor="Poco tiempo, menos de 30 minutos" data-grupo="tiempo">⏱ Menos de 30 min</button>
-            <button class="opcion-btn" data-valor="Tiempo moderado, una hora" data-grupo="tiempo">🕐 Alrededor de 1 hora</button>
-            <button class="opcion-btn" data-valor="Mucho tiempo, puedo leer toda la tarde" data-grupo="tiempo">📖 Toda la tarde</button>
-          </div>
-        </div>
+            <div class="pregunta-grupo">
+              <label class="pregunta-label"><span class="pregunta-num">02</span> ¿Cuánto tiempo tienes para leer?</label>
+              <div class="opciones-grid" id="opciones-tiempo">
+                <button class="opcion-btn" data-valor="Poco tiempo, menos de 30 minutos" data-grupo="tiempo">⏱ Menos de 30 min</button>
+                <button class="opcion-btn" data-valor="Tiempo moderado, una hora" data-grupo="tiempo">🕐 Alrededor de 1 hora</button>
+                <button class="opcion-btn" data-valor="Mucho tiempo, puedo leer toda la tarde" data-grupo="tiempo">📖 Toda la tarde</button>
+              </div>
+            </div>
 
-        <div class="pregunta-grupo">
-          <label class="pregunta-label"><span class="pregunta-num">03</span> ¿Qué buscas en esta lectura?</label>
-          <div class="opciones-grid" id="opciones-objetivo">
-            <button class="opcion-btn" data-valor="Quiero aprender algo nuevo" data-grupo="objetivo">🧠 Aprender algo nuevo</button>
-            <button class="opcion-btn" data-valor="Quiero entretenimiento puro" data-grupo="objetivo">🎭 Entretenimiento</button>
-            <button class="opcion-btn" data-valor="Quiero reflexionar o filosofar" data-grupo="objetivo">💭 Reflexionar</button>
-            <button class="opcion-btn" data-valor="Quiero escapar de la realidad" data-grupo="objetivo">🚀 Escapar de la realidad</button>
-            <button class="opcion-btn" data-valor="Quiero inspirarme o motivarme" data-grupo="objetivo">✨ Inspirarme</button>
+            <div class="pregunta-grupo">
+              <label class="pregunta-label"><span class="pregunta-num">03</span> ¿Qué buscas en esta lectura?</label>
+              <div class="opciones-grid" id="opciones-objetivo">
+                <button class="opcion-btn" data-valor="Quiero aprender algo nuevo" data-grupo="objetivo">🧠 Aprender algo nuevo</button>
+                <button class="opcion-btn" data-valor="Quiero entretenimiento puro" data-grupo="objetivo">🎭 Entretenimiento</button>
+                <button class="opcion-btn" data-valor="Quiero reflexionar o filosofar" data-grupo="objetivo">💭 Reflexionar</button>
+                <button class="opcion-btn" data-valor="Quiero escapar de la realidad" data-grupo="objetivo">🚀 Escapar de la realidad</button>
+                <button class="opcion-btn" data-valor="Quiero inspirarme o motivarme" data-grupo="objetivo">✨ Inspirarme</button>
+              </div>
+            </div>
           </div>
-        </div>
-
-        <div class="pregunta-grupo">
-          <label class="pregunta-label"><span class="pregunta-num">04</span> ¿Hay algún tema que te llame la atención? <span class="opcional">(Opcional)</span></label>
-          <input type="text" id="ia-tema" class="ia-input-tema" placeholder="Ej: historia, amor, política, filosofía..." aria-label="Tema o interés para recomendación" />
-        </div>
+        </details>
 
         <div class="modal-acciones">
           <button id="btnCancelarIA" class="btn-cancelar">Cancelar</button>
@@ -639,7 +674,7 @@
           <div class="lector-bloqueo-icono"><i data-lucide="book-open" class="icono-xl"></i></div>
           <h2 class="lector-bloqueo-titulo">Has llegado al final de la vista previa</h2>
           <p class="lector-bloqueo-texto">
-            Este libro y los más de 3,000 títulos del catálogo están disponibles completos — incluyendo descargas en <strong>PDF y EPUB</strong> (ideal para Kindle o tu app de lectura favorita) — con un pago único de <strong>$100 MXN</strong>. Sin mensualidades ni cargos ocultos.
+            Este libro y los más de 3,000 títulos del catálogo (en crecimiento semanal y con pedidos a solicitud) están disponibles completos — incluyendo descargas en <strong>PDF y EPUB</strong> (ideal para Kindle o tu app de lectura favorita) — con un pago único de <strong>$100 MXN</strong>. Sin mensualidades ni cargos ocultos.
           </p>
           <div class="lector-bloqueo-opciones">
             <a href="https://mpago.la/1Ek1HPz" target="_blank" rel="noopener" class="btn-comprar-preview"><i data-lucide="key-round" class="icono-sm"></i> Obtener Acceso Lifetime — $100 MXN</a>
@@ -814,7 +849,13 @@
           <div class="beneficio-item">
             <div class="beneficio-icono"><i data-lucide="book-open"></i></div>
             <div class="beneficio-texto">
-              <strong>Lectura sin límites:</strong> Accede a las más de 3,000 obras completas (elimina el límite de vista previa de 15 páginas).
+              <strong>Lectura sin límites:</strong> Accede a las más de 3,000 obras completas en crecimiento continuo (elimina el límite de vista previa de 15 páginas).
+            </div>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icono"><i data-lucide="sparkles"></i></div>
+            <div class="beneficio-texto">
+              <strong>Catálogo vivo + Libros a solicitud:</strong> Sumamos títulos cada semana y como miembro puedes pedirnos obras por WhatsApp para agregarlas por ti (sujeto a edición digital).
             </div>
           </div>
           <div class="beneficio-item">
@@ -867,6 +908,15 @@
           <a href="https://mpago.la/1Ek1HPz" target="_blank" rel="noopener" class="btn-mercadopago-checkout" id="btnMercadoPagoCheckout" aria-label="Pagar con Mercado Pago">
             <img src="mercadopago.png" alt="Mercado Pago" class="img-mercadopago-logo" width="160" height="40" loading="lazy" />
             <span id="textoMercadoPagoCheckout" class="texto-mp-estado" style="display:none">Conectando con Mercado Pago…</span>
+          </a>
+        </div>
+
+        <div class="compra-whatsapp-caja">
+          <p class="compra-whatsapp-texto">
+            ¿Buscas un libro en especial o prefieres pagar por <strong>transferencia (SPEI)</strong>?
+          </p>
+          <a href="https://wa.me/524811289106?text=Hola%20Libractiva%2C%20tengo%20dudas%20sobre%20un%20libro%20o%20quiero%20activar%20mi%20Acceso%20Lifetime%20(%24100%20MXN)%20por%20transferencia." target="_blank" rel="noopener" class="btn-whatsapp-compra" id="btnWhatsappCompra">
+            <i data-lucide="message-circle" class="icono-sm"></i> Preguntar o pagar por WhatsApp
           </a>
         </div>
 
@@ -986,12 +1036,18 @@
     </button>
   </nav>
 
+  <!-- Botón flotante de WhatsApp (dudas y solicitud de obras) -->
+  <a href="https://wa.me/524811289106?text=Hola%20Libractiva%2C%20quisiera%20preguntar%20por%20un%20libro%20o%20sobre%20el%20acceso%20de%20%24100%20MXN." target="_blank" rel="noopener" id="btnWhatsappFlotante" class="btn-whatsapp-flotante" aria-label="Preguntar o pedir un libro por WhatsApp" title="¿Buscas un libro o tienes dudas? Escríbenos">
+    <i data-lucide="message-circle" class="icono-sm"></i>
+    <span class="whatsapp-flotante-txt">Pedir libro</span>
+  </a>
+
   <!-- Botón flotante para volver arriba -->
   <button id="btnScrollTop" class="btn-scroll-top" aria-label="Volver arriba" style="display:none">
     <i data-lucide="chevron-up"></i>
   </button>
 
-  <script src="lucide.min.js"></script>
-  <script src="app.js?v=54"></script>
+  <script defer src="lucide.min.js"></script>
+  <script defer src="app.js?v=55"></script>
 </body>
 </html>

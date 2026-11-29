@@ -41,9 +41,29 @@ function esDonador(req) {
   return crypto.timingSafeEqual(bufFirma, bufEsperada);
 }
 
+const STOPWORDS_ES = new Set([
+  'para', 'como', 'quiero', 'quiere', 'busco', 'dame', 'recomienda',
+  'recomiendame', 'libros', 'libro', 'algo', 'leer', 'una', 'uno', 'unos',
+  'unas', 'los', 'las', 'del', 'que', 'con', 'por', 'sobre', 'mas', 'muy',
+  'hoy', 'dia', 'noche', 'noches', 'dejar', 'tengo', 'ganas', 'me', 'te',
+  'nos', 'ese', 'esa', 'eso', 'este', 'esta', 'cual', 'cuales'
+]);
+
+function normalizarTextoBusqueda(texto) {
+  return (texto || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+    .trim();
+}
+
 // ── Prefiltrado inteligente de candidatos (~75 libros más afines) ──
 function preseleccionarCandidatos(libros, { estado, tiempo, objetivo, tema }) {
-  const palabrasTema = tema ? tema.toLowerCase().split(/\s+/).filter(w => w.length > 2) : [];
+  const temaNorm = normalizarTextoBusqueda(tema);
+  const palabrasTema = temaNorm
+    ? temaNorm.split(/\s+/).filter(w => w.length > 2 && !STOPWORDS_ES.has(w))
+    : [];
 
   const mapaObjetivoGeneros = {
     "aprender": ["Divulgación Científica", "Filosofía", "Ensayo", "Historia y Crónica", "Psicología y Autoayuda", "Biografía y Memorias", "Economía y Política"],
@@ -53,26 +73,33 @@ function preseleccionarCandidatos(libros, { estado, tiempo, objetivo, tema }) {
     "inspirar": ["Biografía y Memorias", "Psicología y Autoayuda", "Filosofía", "Ensayo", "Novela"]
   };
 
-  const objetivoNorm = (objetivo || '').toLowerCase();
-  const objetivoKey = Object.keys(mapaObjetivoGeneros).find(k => objetivoNorm.includes(k)) || "aprender";
-  const generosObjetivo = mapaObjetivoGeneros[objetivoKey] || [];
+  const objetivoNorm = normalizarTextoBusqueda(objetivo || tema || '');
+  const objetivoKey = Object.keys(mapaObjetivoGeneros).find(k => objetivoNorm.includes(k)) || '';
+  const generosObjetivo = objetivoKey ? (mapaObjetivoGeneros[objetivoKey] || []) : [];
+
+  // Pistas de género extra si el usuario describe emociones o temas en texto libre
+  const pistasPsicologia = ['sobrepensar', 'ansiedad', 'estres', 'autoestima', 'mente', 'calma', 'habitos', 'relaciones', 'apego', 'emocion', 'trauma'].some(k => temaNorm.includes(k));
+  const pistasThriller = ['thriller', 'misterio', 'suspenso', 'crimen', 'asesin', 'intriga', 'polici'].some(k => temaNorm.includes(k));
 
   const scored = libros.map(l => {
     let score = 0;
     const gen = l.genero || "";
-    const tit = (l.titulo || "").toLowerCase();
-    const desc = (l.descripcion || "").toLowerCase();
-    const aut = (l.autor || "").toLowerCase();
+    const genNorm = normalizarTextoBusqueda(gen);
+    const titNorm = normalizarTextoBusqueda(l.titulo);
+    const descNorm = normalizarTextoBusqueda(l.descripcion);
+    const autNorm = normalizarTextoBusqueda(l.autor);
 
-    // 1. Afinidad por género según el objetivo principal
+    // 1. Afinidad por género según el objetivo principal o pistas del prompt
     if (generosObjetivo.includes(gen)) score += 6;
+    if (pistasPsicologia && (gen === "Psicología y Autoayuda" || gen === "Filosofía")) score += 8;
+    if (pistasThriller && (gen === "Misterio y Thriller" || gen === "Novela negra")) score += 8;
 
-    // 2. Búsqueda semántica por tema ingresado por el usuario
+    // 2. Búsqueda semántica por palabras clave del tema ingresado por el usuario
     for (const w of palabrasTema) {
-      if (tit.includes(w)) score += 12;
-      if (gen.toLowerCase().includes(w)) score += 8;
-      if (desc.includes(w)) score += 5;
-      if (aut.includes(w)) score += 6;
+      if (titNorm.includes(w)) score += 12;
+      if (genNorm.includes(w)) score += 8;
+      if (descNorm.includes(w)) score += 6;
+      if (autNorm.includes(w)) score += 6;
     }
 
     // 3. Ajuste por tiempo disponible y extensión de páginas
@@ -116,10 +143,14 @@ function generarFallbackInteligente(candidatos, { estado, objetivo, tema }) {
     idx++;
   }
 
+  const motivoTexto = tema
+    ? `lo que buscas («${tema}»)`
+    : (objetivo ? objetivo.toLowerCase() : 'una gran lectura hoy');
+
   const plantillas = [
-    (l) => `Dado que te sientes ${estado ? estado.toLowerCase() : 'con curiosidad'} y buscas ${objetivo ? objetivo.toLowerCase() : 'una buena lectura'}, «${l.titulo}» te atrapará desde el inicio por su ritmo envolvente y claridad.`,
-    (l) => `Una obra sobresaliente de ${l.autor} dentro de ${l.genero}. Es perfecta para sumergirte y desconectar por completo de las prisas cotidianas.`,
-    (l) => `Ideal para tu momento de lectura actual: te brindará una perspectiva lúcida e inspiradora que conecta con tus intereses de hoy.`
+    (l) => `Pensado justo para ${motivoTexto}, «${l.titulo}» te atrapará desde las primeras páginas por su claridad y enfoque directo.`,
+    (l) => `Una obra destacada de ${l.autor} dentro de ${l.genero}, ideal para lo que quieres leer${estado ? ` sintiéndote ${estado.toLowerCase()}` : ''}.`,
+    (l) => `Excelente complemento para tu momento actual: aporta ideas y ritmo envolvente que conectan con ${motivoTexto}.`
   ];
 
   return seleccionados.map((l, i) => ({
@@ -202,13 +233,14 @@ module.exports = async function handler(req, res) {
 
   // ── 1. RECIBIR DATOS DEL USUARIO ──
   const { estado, tiempo, objetivo, tema } = req.body || {};
-  if (!estado || !tiempo || !objetivo) {
-    return res.status(400).json({ error: 'Faltan datos del perfil del lector (estado, tiempo, objetivo)' });
+  const temaLimpio = typeof tema === 'string' ? tema.trim() : '';
+  if (!temaLimpio && !estado && !tiempo && !objetivo) {
+    return res.status(400).json({ error: 'Indica qué quieres leer o selecciona al menos una opción de tu perfil' });
   }
 
   // ── 2. PRESELECCIONAR LOS CANDIDATOS MÁS RELEVANTES (~75 LIBROS) ──
   const todosLosLibros = obtenerLibros();
-  const candidatos = preseleccionarCandidatos(todosLosLibros, { estado, tiempo, objetivo, tema });
+  const candidatos = preseleccionarCandidatos(todosLosLibros, { estado, tiempo, objetivo, tema: temaLimpio });
 
   const catalogoCompacto = candidatos.map(l =>
     `${l.id}|${l.titulo}|${l.autor}|${l.genero}`
@@ -239,17 +271,17 @@ INSTRUCCIONES:
 ]`;
 
   const userMessage = `PERFIL DEL LECTOR:
-- Estado de animo: ${estado}
-- Tiempo disponible: ${tiempo}
-- Busca: ${objetivo}
-- Tema o interes: ${tema || 'ninguno en particular'}`;
+- Consulta o tema libre: ${temaLimpio || 'ninguno en particular'}
+- Estado de animo: ${estado || 'abierto a sugerencias'}
+- Tiempo disponible: ${tiempo || 'flexible'}
+- Busca: ${objetivo || 'recomendacion acorde a su consulta'}`;
 
   // ── 4. CONSULTA A DEEPSEEK CON TIMEOUT Y FALLBACK ──
   const apiKey = process.env.DEEPSEEK_API_KEY;
 
   if (!apiKey) {
     // Si no hay API key configurada, responder inmediatamente con el fallback inteligente
-    const recomendaciones = generarFallbackInteligente(candidatos, { estado, objetivo, tema });
+    const recomendaciones = generarFallbackInteligente(candidatos, { estado, objetivo, tema: temaLimpio });
     return res.status(200).json({ recomendaciones });
   }
 
@@ -301,6 +333,6 @@ INSTRUCCIONES:
   }
 
   // ── 5. FALLBACK AUTOMÁTICO EN CASO DE TIMEOUT O ERROR DE RED ──
-  const recomendacionesFallback = generarFallbackInteligente(candidatos, { estado, objetivo, tema });
+  const recomendacionesFallback = generarFallbackInteligente(candidatos, { estado, objetivo, tema: temaLimpio });
   return res.status(200).json({ recomendaciones: recomendacionesFallback });
 };
