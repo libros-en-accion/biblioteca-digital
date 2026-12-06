@@ -110,7 +110,7 @@ module.exports = async function handler(req, res) {
     if (!registro) {
       return res.status(404).json({
         valido: false,
-        error: 'Código o folio no reconocido. Verifica que esté bien escrito o adquiere tu Acceso Lifetime por $100 MXN.'
+        error: 'Código o folio no reconocido. Verifica que esté bien escrito o adquiere tu Acceso Lifetime por $99 MXN.'
       });
     }
 

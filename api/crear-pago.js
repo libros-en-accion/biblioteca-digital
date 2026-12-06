@@ -51,13 +51,13 @@ module.exports = async function handler(req, res) {
   const payload = {
     items: [
       {
-        id: 'LTD-LIBRACTIVA-100',
+        id: 'LTD-LIBRACTIVA-99',
         title: 'Acceso Lifetime — Libractiva (+3,000 Libros)',
         description: 'Código de acceso permanente para lectura completa y descargas PDF/EPUB en hasta 3 dispositivos.',
         category_id: 'books',
         quantity: 1,
         currency_id: 'MXN',
-        unit_price: 100
+        unit_price: 99
       }
     ],
     external_reference: tieneEmail ? emailLimpio : 'compra_directa_web',

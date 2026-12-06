@@ -5,7 +5,7 @@
 const crypto = require('crypto');
 const tls = require('tls');
 
-const PRECIO_MINIMO_MXN = 95; // Precio oficial $100 MXN (margen por redondeos)
+const PRECIO_MINIMO_MXN = 95; // Precio oficial $99 MXN (margen por redondeos)
 const LIMITE_DISPOSITIVOS_DEFAULT = 3;
 const ALFABETO_CODIGO = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // Sin 0, O, 1, I para evitar confusión
 

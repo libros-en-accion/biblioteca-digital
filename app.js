@@ -2576,9 +2576,9 @@ function abrirModalCompra() {
   modal.classList.add('abierto');
   document.body.style.overflow = 'hidden';
   trackMetaEvent('AddToCart', {
-    value: 100.0,
+    value: 99.0,
     currency: 'MXN',
-    content_ids: ['LTD-LIBRACTIVA-100'],
+    content_ids: ['LTD-LIBRACTIVA-99'],
     content_type: 'product'
   });
 
@@ -2647,9 +2647,9 @@ async function iniciarCheckoutMercadoPago(e) {
     estadoMp.style.display = 'block';
   }
   trackMetaEvent('InitiateCheckout', {
-    value: 100.0,
+    value: 99.0,
     currency: 'MXN',
-    content_ids: ['LTD-LIBRACTIVA-100'],
+    content_ids: ['LTD-LIBRACTIVA-99'],
     content_type: 'product'
   });
 
@@ -2923,7 +2923,7 @@ function mostrarCTAEnResultadosIA() {
     <p>¿Te gustaron las recomendaciones? Lee estos libros completos y descárgalos en PDF y EPUB.</p>
     ${usosRestantes > 0 ? `<p class="ia-usos-restantes"><i data-lucide="zap" class="icono-xs"></i> Te ${usosRestantes === 1 ? 'queda' : 'quedan'} <strong>${usosRestantes}</strong> consulta${usosRestantes === 1 ? '' : 's'} gratuita${usosRestantes === 1 ? '' : 's'}</p>` : '<p class="ia-usos-restantes ia-usos-agotados"><i data-lucide="alert-triangle" class="icono-xs"></i> Has agotado tus consultas gratuitas</p>'}
     <a href="https://mpago.la/1Ek1HPz" target="_blank" rel="noopener" class="btn-comprar-ia">
-      <i data-lucide="key-round" class="icono-sm"></i> Desbloquear acceso completo — $100 MXN
+      <i data-lucide="key-round" class="icono-sm"></i> Desbloquear acceso completo — $99 MXN
     </a>
   `;
   if (window.lucide) lucide.createIcons({ root: ctaEl });
@@ -4722,7 +4722,7 @@ async function verificarRetornoPagoMercadoPago() {
       if (!localStorage.getItem(fbPurchaseKey)) {
         trackMetaEvent(
           'Purchase',
-          { value: 100.0, currency: 'MXN', content_ids: ['LTD-LIBRACTIVA-100'], content_type: 'product' },
+          { value: 99.0, currency: 'MXN', content_ids: ['LTD-LIBRACTIVA-99'], content_type: 'product' },
           { eventID: `mp_${paymentId}` }
         );
         localStorage.setItem(fbPurchaseKey, '1');
