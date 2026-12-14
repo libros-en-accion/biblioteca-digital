@@ -6,12 +6,12 @@ const LIBROS_DESTACADOS_IDS = [
   2835, // El poder del ahora
   2079, // 1984
   1140, // El amor en los tiempos del colera
-  2828, // El monje que vendio su Ferrari
   1139, // Cien anos de soledad
+  2828, // El monje que vendio su Ferrari
   2300, // La Sombra del Viento
+  2944, // La naranja mecanica
   2241, // Tormenta de espadas ed ilustrada
-  2853, // La guerra no tiene rostro de mujer
-  2944 // La naranja mecanica
+  670 // Rayuela Edicion conmemorativa de la RAE y la ASALE
 ];
 
 // ── CURADURÍA EDITORIAL: ORDEN POR DEFECTO Y BESTSELLERS ──
