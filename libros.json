@@ -2411,8 +2411,8 @@
     "descripcion": "Tratado pedagógico sobre los principios fundamentales de la física, la química y la astronomía.",
     "pdf": "https://drive.google.com/file/d/1ZQbAQYCGMTDic-4MzmPj0o5DfVUowOxl/preview",
     "portada": "portadas/172.webp",
-    "archivo_epub": "001_EPUB/A/Asimov, Isaac/Introduccion a la ciencia - II. Ciencias B - Isaac Asimov.epub",
-    "archivo_pdf": "A/Asimov, Isaac/Introduccion a la ciencia - II. Ciencias B - Isaac Asimov.pdf",
+    "archivo_epub": "001_EPUB/A/Asimov, Isaac/Introduccion a la ciencia - I. Ciencias Fi - Isaac Asimov.epub",
+    "archivo_pdf": "A/Asimov, Isaac/Introduccion a la ciencia - I. Ciencias Fi - Isaac Asimov.pdf",
     "idioma": "es",
     "paginas": 652
   },
@@ -2425,7 +2425,9 @@
     "descripcion": "Volumen dedicado a la biología, la medicina y el estudio de los seres vivos.",
     "pdf": "https://drive.google.com/file/d/1w6661efk-XBilznj95kuEldR0E8o9oUB/preview",
     "portada": "portadas/173.webp",
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "A/Asimov, Isaac/Introduccion a la ciencia - II. Ciencias B - Isaac Asimov.pdf",
+    "archivo_epub": "001_EPUB/A/Asimov, Isaac/Introduccion a la ciencia - II. Ciencias B - Isaac Asimov.epub"
   },
   {
     "id": 174,
@@ -21712,7 +21714,8 @@
     "descripcion": "Un joven inmigrante europeo vive peripecias absurdas y desafortunadas en un Estados Unidos surrealista.",
     "pdf": "https://drive.google.com/file/d/1EiAOZxHsTaL1PG33w1OZsBxxcCBenwSD/preview",
     "portada": "portadas/1549.webp",
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_epub": "001_EPUB/K/Kafka, Franz/El_desaparecido_America-Kafka_Franz.epub"
   },
   {
     "id": 1550,
@@ -21977,7 +21980,8 @@
     "portada": "portadas/1568.webp",
     "archivo_pdf": "K/King, Stephen/22 11 63 (Stephen King).pdf",
     "idioma": "es",
-    "paginas": 746
+    "paginas": 746,
+    "archivo_epub": "001_EPUB/K/King, Stephen/22 11 63 - Stephen King.epub"
   },
   {
     "id": 1569,
@@ -22641,8 +22645,8 @@
     "descripcion": "Una niña recibe una caja misteriosa con botones que pueden otorgar bendiciones o causar catástrofes globales.",
     "pdf": "https://drive.google.com/file/d/1tSv4dsRmbcrGuRxvwgGKyiggrpUm-LD7/preview",
     "portada": "portadas/1616.webp",
-    "archivo_epub": "001_EPUB/K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 2.epub",
-    "archivo_pdf": "K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 2.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 1.epub",
+    "archivo_pdf": "K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 1.pdf",
     "serie": {
       "nombre": "Trilogía de Gwendy",
       "orden": 1
@@ -22663,7 +22667,9 @@
       "nombre": "Trilogía de Gwendy",
       "orden": 2
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 2.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 2.epub"
   },
   {
     "id": 1618,
@@ -22678,7 +22684,9 @@
       "nombre": "Trilogía de Gwendy",
       "orden": 3
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 3.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/Gwendy (Stephen King y Richard Chizmar) - Tomo 3.epub"
   },
   {
     "id": 1619,
@@ -27480,7 +27488,8 @@
       "nombre": "1Q84",
       "orden": 1
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_epub": "001_EPUB/M/Murakami, Haruki/1Q84 - (Libros 1 y 2) - Haruki Murakami.epub"
   },
   {
     "id": 1963,
@@ -31553,7 +31562,8 @@
     "portada": "portadas/2248.webp",
     "archivo_pdf": "R/Rice, Anne/01 - Anne Rice - Entrevista con el Vampiro.pdf",
     "idioma": "es",
-    "paginas": 231
+    "paginas": 231,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/Entrevista con el Vampiro - Anne Rice.epub"
   },
   {
     "id": 2249,
@@ -31580,7 +31590,8 @@
     "portada": "portadas/2250.webp",
     "archivo_pdf": "R/Rice, Anne/03 - Anne Rice - La Reina de los Condenados.pdf",
     "idioma": "es",
-    "paginas": 411
+    "paginas": 411,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/La Reina de los Condenados - Anne Rice.epub"
   },
   {
     "id": 2251,
@@ -31593,7 +31604,8 @@
     "portada": "portadas/2251.webp",
     "archivo_pdf": "R/Rice, Anne/04 - Anne Rice - El Ladron de Cuerpos.pdf",
     "idioma": "es",
-    "paginas": 210
+    "paginas": 210,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/El Ladron de Cuerpos - Anne Rice.epub"
   },
   {
     "id": 2252,
@@ -31620,7 +31632,8 @@
     "portada": "portadas/2253.webp",
     "archivo_pdf": "R/Rice, Anne/06 - Anne Rice - Armand el Vampiro.pdf",
     "idioma": "es",
-    "paginas": 323
+    "paginas": 323,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/Armand el Vampiro - Anne Rice.epub"
   },
   {
     "id": 2254,
@@ -31633,7 +31646,8 @@
     "portada": "portadas/2254.webp",
     "archivo_pdf": "R/Rice, Anne/07 - Anne Rice- Merrick.pdf",
     "idioma": "es",
-    "paginas": 140
+    "paginas": 140,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/Merrick - Anne Rice.epub"
   },
   {
     "id": 2255,
@@ -31646,7 +31660,8 @@
     "portada": "portadas/2255.webp",
     "archivo_pdf": "R/Rice, Anne/08 - Anne Rice - Sangre y Oro.pdf",
     "idioma": "es",
-    "paginas": 326
+    "paginas": 326,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/Sangre y Oro - Anne Rice.epub"
   },
   {
     "id": 2256,
@@ -31659,7 +31674,8 @@
     "portada": "portadas/2256.webp",
     "archivo_pdf": "R/Rice, Anne/09 - Anne Rice - El Santuario.pdf",
     "idioma": "es",
-    "paginas": 282
+    "paginas": 282,
+    "archivo_epub": "001_EPUB/R/Rice, Anne/El Santuario - Anne Rice.epub"
   },
   {
     "id": 2257,
