@@ -878,7 +878,8 @@
     "portada": "portadas/64.webp",
     "archivo_pdf": "A/Andersen, Hans Christian/La_sombra-Hans_Christian_Andersen.pdf",
     "idioma": "es",
-    "paginas": 10
+    "paginas": 10,
+    "archivo_epub": "001_EPUB/A/Andersen, Hans Christian/La_sombra-Hans_Christian_Andersen.epub"
   },
   {
     "id": 65,
@@ -891,7 +892,8 @@
     "portada": "portadas/65.webp",
     "archivo_pdf": "A/Andersen, Hans Christian/Las_habichuelas_magicas-Hans_Christian_Andersen.pdf",
     "idioma": "es",
-    "paginas": 6
+    "paginas": 6,
+    "archivo_epub": "001_EPUB/A/Andersen, Hans Christian/Las_habichuelas_magicas-Hans_Christian_Andersen.epub"
   },
   {
     "id": 66,
@@ -918,7 +920,8 @@
     "portada": "portadas/67.webp",
     "archivo_pdf": "A/Anonimo/Evangelio_de_Judas-Anonimo.pdf",
     "idioma": "es",
-    "paginas": 18
+    "paginas": 18,
+    "archivo_epub": "001_EPUB/A/Anonimo/Evangelio_de_Judas-Anonimo.epub"
   },
   {
     "id": 68,
@@ -931,7 +934,8 @@
     "portada": "portadas/68.webp",
     "archivo_pdf": "A/Anonimo/Kamasutra_el_arte_de_amar-Anonimo.pdf",
     "idioma": "es",
-    "paginas": 73
+    "paginas": 73,
+    "archivo_epub": "001_EPUB/A/Anonimo/Kamasutra_el_arte_de_amar-Anonimo.epub"
   },
   {
     "id": 69,
@@ -4119,7 +4123,8 @@
     "portada": "portadas/294.webp",
     "archivo_pdf": "B/Besant, Annie/Karma-Annie_Besant.pdf",
     "idioma": "es",
-    "paginas": 36
+    "paginas": 36,
+    "archivo_epub": "001_EPUB/B/Besant, Annie/Karma-Annie_Besant.epub"
   },
   {
     "id": 295,
@@ -4132,7 +4137,8 @@
     "portada": "portadas/295.webp",
     "archivo_pdf": "B/Blasco Ibanez, Vicente/Canas_y_barro-Vicente_Blasco_Ibanez.pdf",
     "idioma": "es",
-    "paginas": 79
+    "paginas": 79,
+    "archivo_epub": "001_EPUB/B/Blasco Ibanez, Vicente/Canas_y_barro-Vicente_Blasco_Ibanez.epub"
   },
   {
     "id": 296,
@@ -4565,7 +4571,8 @@
     "portada": "portadas/327.webp",
     "archivo_pdf": "B/Bravo, David/Copia_este_libro-David_Bravo.pdf",
     "idioma": "es",
-    "paginas": 144
+    "paginas": 144,
+    "archivo_epub": "001_EPUB/B/Bravo, David/Copia_este_libro-David_Bravo.epub"
   },
   {
     "id": 328,
@@ -5803,7 +5810,8 @@
     "portada": "portadas/413.webp",
     "archivo_pdf": "C/Calderon de la Barca, Pedro/El_mayor_encanto_amor-Calderon_de_la_Barca_Pedro.pdf",
     "idioma": "es",
-    "paginas": 83
+    "paginas": 83,
+    "archivo_epub": "001_EPUB/C/Calderon de la Barca, Pedro/El_mayor_encanto_amor-Calderon_de_la_Barca_Pedro.epub"
   },
   {
     "id": 414,
@@ -5816,7 +5824,8 @@
     "portada": "portadas/414.webp",
     "archivo_pdf": "C/Calderon de la Barca, Pedro/La_vida_es_sueno-Calderon_de_la_Barca_Pedro.pdf",
     "idioma": "es",
-    "paginas": 187
+    "paginas": 187,
+    "archivo_epub": "001_EPUB/C/Calderon de la Barca, Pedro/La_vida_es_sueno-Calderon_de_la_Barca_Pedro.epub"
   },
   {
     "id": 415,
@@ -6061,7 +6070,8 @@
     "portada": "portadas/431.webp",
     "archivo_pdf": "C/Calvino, Italo/Las_ciudades_Invisibles-Italo_Calvino.pdf",
     "idioma": "es",
-    "paginas": 69
+    "paginas": 69,
+    "archivo_epub": "001_EPUB/C/Calvino, Italo/Las_ciudades_Invisibles-Italo_Calvino.epub"
   },
   {
     "id": 432,
@@ -6522,7 +6532,8 @@
     "portada": "portadas/464.webp",
     "archivo_pdf": "C/Carroll, Lewis/Alicia_en_el_pais_de_las_maravillas-Carroll_Lewis.pdf",
     "idioma": "es",
-    "paginas": 114
+    "paginas": 114,
+    "archivo_epub": "001_EPUB/C/Carroll, Lewis/Alicia_en_el_pais_de_las_maravillas-Carroll_Lewis.epub"
   },
   {
     "id": 465,
@@ -6605,7 +6616,8 @@
     "portada": "portadas/470.webp",
     "archivo_pdf": "C/Chejov, Anton/La_dama_del_perrito-Anton_Chejov.pdf",
     "idioma": "es",
-    "paginas": 20
+    "paginas": 20,
+    "archivo_epub": "001_EPUB/C/Chejov, Anton/La_dama_del_perrito-Anton_Chejov.epub"
   },
   {
     "id": 471,
@@ -7234,7 +7246,8 @@
     "portada": "portadas/515.webp",
     "archivo_pdf": "C/Christie, Agatha/Diez_negritos-Christie_Agatha.pdf",
     "idioma": "es",
-    "paginas": 187
+    "paginas": 187,
+    "archivo_epub": "001_EPUB/C/Christie, Agatha/Diez_negritos-Christie_Agatha.epub"
   },
   {
     "id": 516,
@@ -8817,7 +8830,8 @@
     "portada": "portadas/629.webp",
     "archivo_pdf": "C/Conrad, Joseph/El_corazon_de_las_tinieblas-Joseph_Conrad.pdf",
     "idioma": "es",
-    "paginas": 121
+    "paginas": 121,
+    "archivo_epub": "001_EPUB/C/Conrad, Joseph/El_corazon_de_las_tinieblas-Joseph_Conrad.epub"
   },
   {
     "id": 630,
@@ -10034,7 +10048,8 @@
     "portada": "portadas/717.webp",
     "archivo_pdf": "D/Dawkins, Richard /Richard Dawkins - El gen egoísta.pdf",
     "idioma": "es",
-    "paginas": 289
+    "paginas": 289,
+    "archivo_epub": "001_EPUB/D/Dawkins, Richard /Richard Dawkins - El gen egoísta.epub"
   },
   {
     "id": 718,
@@ -10047,7 +10062,8 @@
     "portada": "portadas/718.webp",
     "archivo_pdf": "D/Dawkins, Richard /Richard Dawkins - El relojero ciego.pdf",
     "idioma": "es",
-    "paginas": 183
+    "paginas": 183,
+    "archivo_epub": "001_EPUB/D/Dawkins, Richard /Richard Dawkins - El relojero ciego.epub"
   },
   {
     "id": 719,
@@ -10060,7 +10076,8 @@
     "portada": "portadas/719.webp",
     "archivo_pdf": "D/Dawkins, Richard /Richard Dawkins - Escalando el monte improbable.pdf",
     "idioma": "es",
-    "paginas": 374
+    "paginas": 374,
+    "archivo_epub": "001_EPUB/D/Dawkins, Richard /Richard Dawkins - Escalando el monte improbable.epub"
   },
   {
     "id": 720,
@@ -10100,7 +10117,7 @@
     "pdf": "https://drive.google.com/file/d/1yx6tHpJf7wNviKFuKHY_ZV-abhxoRZTT/preview",
     "portada": "portadas/722.webp",
     "archivo_pdf": "D/Dennett, Daniel /Dennett Daniel - De Las Bacterias A Bach.pdf",
-    "archivo_epub": "001_EPUB/D/Dennett, Daniel /Dennett Daniel - Tipos De Mentes - Hacia Una Comprension De La Conciencia.epub",
+    "archivo_epub": "001_EPUB/D/Dennett, Daniel /Dennett Daniel - De Las Bacterias A Bach.epub",
     "idioma": "es",
     "paginas": 649
   },
@@ -10115,7 +10132,8 @@
     "portada": "portadas/723.webp",
     "archivo_pdf": "D/Dennett, Daniel /Dennett Daniel - Tipos De Mentes - Hacia Una Comprension De La Conciencia.pdf",
     "idioma": "es",
-    "paginas": 224
+    "paginas": 224,
+    "archivo_epub": "001_EPUB/D/Dennett, Daniel /Dennett Daniel - Tipos De Mentes - Hacia Una Comprension De La Conciencia.epub"
   },
   {
     "id": 725,
@@ -10842,7 +10860,8 @@
     "portada": "portadas/776.webp",
     "archivo_pdf": "D/Dickens, Charles/Tiempos_dificiles-Charles_Dickens.pdf",
     "idioma": "es",
-    "paginas": 742
+    "paginas": 742,
+    "archivo_epub": "001_EPUB/D/Dickens, Charles/Tiempos_dificiles-Charles_Dickens.epub"
   },
   {
     "id": 777,
@@ -11429,7 +11448,8 @@
     "portada": "portadas/818.webp",
     "archivo_pdf": "D/Dumas, Alexandre/El_tulipan_negro-Dumas_Alexandre.pdf",
     "idioma": "es",
-    "paginas": 204
+    "paginas": 204,
+    "archivo_epub": "001_EPUB/D/Dumas, Alexandre/El_tulipan_negro-Dumas_Alexandre.epub"
   },
   {
     "id": 819,
@@ -13584,7 +13604,8 @@
     "portada": "portadas/974.webp",
     "archivo_pdf": "E/Einstein, Albert/Mi_credo_Humanista-Einstein_Albert.pdf",
     "idioma": "es",
-    "paginas": 107
+    "paginas": 107,
+    "archivo_epub": "001_EPUB/E/Einstein, Albert/Mi_credo_Humanista-Einstein_Albert.epub"
   },
   {
     "id": 975,
@@ -14437,7 +14458,8 @@
     "portada": "portadas/1035.webp",
     "archivo_pdf": "F/Fenimore Cooper, James/El_ultimo_mohicano-James_Fenimore_Cooper.pdf",
     "idioma": "es",
-    "paginas": 401
+    "paginas": 401,
+    "archivo_epub": "001_EPUB/F/Fenimore Cooper, James/El_ultimo_mohicano-James_Fenimore_Cooper.epub"
   },
   {
     "id": 1037,
@@ -16225,7 +16247,8 @@
     "portada": "portadas/1162.webp",
     "archivo_pdf": "G/Garcia, Yolanda/Relatos de la cacerola_yolanda_garcia.pdf",
     "idioma": "es",
-    "paginas": 30
+    "paginas": 30,
+    "archivo_epub": "001_EPUB/G/Garcia, Yolanda/Relatos de la cacerola_yolanda_garcia.epub"
   },
   {
     "id": 1163,
@@ -16868,7 +16891,8 @@
     "portada": "portadas/1208.webp",
     "archivo_pdf": "G/Goethe, Wolfgang Johann/Fausto-Goethe_Wolfgang__Johann.pdf",
     "idioma": "es",
-    "paginas": 131
+    "paginas": 131,
+    "archivo_epub": "001_EPUB/G/Goethe, Wolfgang Johann/Fausto-Goethe_Wolfgang__Johann.epub"
   },
   {
     "id": 1209,
@@ -17265,7 +17289,8 @@
     "portada": "portadas/1235.webp",
     "archivo_pdf": "G/Grimm, Hermanos/Los_tres_pelos_de_oro_del_diablo-Hermanos_Grimm.pdf",
     "idioma": "es",
-    "paginas": 10
+    "paginas": 10,
+    "archivo_epub": "001_EPUB/G/Grimm, Hermanos/Los_tres_pelos_de_oro_del_diablo-Hermanos_Grimm.epub"
   },
   {
     "id": 1236,
@@ -21938,7 +21963,8 @@
     "portada": "portadas/1567.webp",
     "archivo_pdf": "K/Kierkegaard, Soren/Diario_de_un_seductor-Kierkegaard_Soren.pdf",
     "idioma": "es",
-    "paginas": 131
+    "paginas": 131,
+    "archivo_epub": "001_EPUB/K/Kierkegaard, Soren/Diario_de_un_seductor-Kierkegaard_Soren.epub"
   },
   {
     "id": 1568,
@@ -21976,7 +22002,7 @@
     "descripcion": "Tras una plaga gripal, los supervivientes se dividen en dos bandos en una lucha épica.",
     "pdf": "https://drive.google.com/file/d/1VdaAWCNcT30abBklthcyAKxgjNwukyOL/preview",
     "portada": "portadas/1570.webp",
-    "archivo_epub": "001_EPUB/K/King, Stephen/Apocalipsis (Stephen King) - Tomo 2.epub",
+    "archivo_epub": "001_EPUB/K/King, Stephen/Apocalipsis (Stephen King) - Tomo 1.epub",
     "archivo_pdf": "K/King, Stephen/Apocalipsis (Stephen King) - Tomo 1.pdf",
     "serie": {
       "nombre": "Apocalipsis",
@@ -21998,7 +22024,9 @@
       "nombre": "Apocalipsis",
       "orden": 2
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/Apocalipsis (Stephen King) - Tomo 2.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/Apocalipsis (Stephen King) - Tomo 2.epub"
   },
   {
     "id": 1572,
@@ -22773,12 +22801,13 @@
     "descripcion": "La épica odisea de Roland Deschain para encontrar el eje que une todos los universos conocidos.",
     "pdf": "https://drive.google.com/file/d/14r1NH2Bg4SgE17nr87E6xD4tV5kw0xF8/preview",
     "portada": "portadas/1627.webp",
-    "archivo_epub": "001_EPUB/K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 5.epub",
+    "archivo_epub": "001_EPUB/K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 1.epub",
     "serie": {
       "nombre": "La Torre Oscura",
       "orden": 1
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 1.pdf"
   },
   {
     "id": 1628,
@@ -22793,7 +22822,9 @@
       "nombre": "La Torre Oscura",
       "orden": 2
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 2.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 2.epub"
   },
   {
     "id": 1629,
@@ -22808,7 +22839,9 @@
       "nombre": "La Torre Oscura",
       "orden": 3
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 3.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/La Torre Oscura (Stephen King) - Tomo 3.epub"
   },
   {
     "id": 1630,
@@ -23120,7 +23153,7 @@
     "pdf": "https://drive.google.com/file/d/1_cUWUNUNVnZ8yQqmGXkJlWzy5YlYtw72/preview",
     "portada": "portadas/1651.webp",
     "archivo_epub": "001_EPUB/K/King, Stephen/Las cuatro estaciones (Stephen King) - Tomo 1.epub",
-    "archivo_pdf": "K/King, Stephen/Las cuatro estaciones (Stephen King) - Tomo 2.pdf",
+    "archivo_pdf": "K/King, Stephen/Las cuatro estaciones (Stephen King) - Tomo 1.pdf",
     "serie": {
       "nombre": "Las Cuatro Estaciones",
       "orden": 1
@@ -23141,7 +23174,9 @@
       "nombre": "Las Cuatro Estaciones",
       "orden": 2
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "K/King, Stephen/Las cuatro estaciones (Stephen King) - Tomo 2.pdf",
+    "archivo_epub": "001_EPUB/K/King, Stephen/Las cuatro estaciones (Stephen King) - Tomo 2.epub"
   },
   {
     "id": 1653,
@@ -23974,7 +24009,8 @@
     "pdf": "https://drive.google.com/file/d/1b-kugBrYHRxH7DS8YzMju_Cjl_jrQL9A/preview",
     "portada": "portadas/1712.webp",
     "archivo_pdf": "L/Lawrence, D. H./El_amante_de_Lady_Chatterley-D._H._Lawrence.pdf",
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_epub": "001_EPUB/L/Lawrence, D. H/El_amante_de_Lady_Chatterley-D._H._Lawrence.epub"
   },
   {
     "id": 1713,
@@ -27118,7 +27154,8 @@
     "portada": "portadas/1937.webp",
     "archivo_pdf": "M/Minsky, Marvin /Sociedad de la mente_de Marvin Minsky.pdf",
     "idioma": "es",
-    "paginas": 332
+    "paginas": 332,
+    "archivo_epub": "001_EPUB/M/Minsky, Marvin /Sociedad de la mente_de Marvin Minsky.epub"
   },
   {
     "id": 1939,
@@ -28990,7 +29027,8 @@
     "portada": "portadas/2072.webp",
     "archivo_pdf": "N/Nietzsche, Friedrich/Mas_alla_del_bien_y_del_mal-Friedrich_Nietzsche.pdf",
     "idioma": "es",
-    "paginas": 361
+    "paginas": 361,
+    "archivo_epub": "001_EPUB/N/Nietzsche, Friedrich/Mas_alla_del_bien_y_del_mal-Friedrich_Nietzsche.epub"
   },
   {
     "id": 2073,
@@ -29395,7 +29433,8 @@
     "portada": "portadas/2101.webp",
     "archivo_pdf": "P/Pessoa, Fernando/El_banquero_anarquista-Fernando_Pessoa.pdf",
     "idioma": "es",
-    "paginas": 116
+    "paginas": 116,
+    "archivo_epub": "001_EPUB/P/Pessoa, Fernando/El_banquero_anarquista-Fernando_Pessoa.epub"
   },
   {
     "id": 2102,
@@ -29435,7 +29474,7 @@
     "pdf": "https://drive.google.com/file/d/10whlMfIqndVI_nE-8pS8vnXeUjAwWCuu/preview",
     "portada": "portadas/2104.webp",
     "archivo_pdf": "P/Pinker, Steven /Steven Pinker - El Instinto del lenguaje.pdf",
-    "archivo_epub": "001_EPUB/P/Pinker, Steven /Steven Pinker - La tabla rasa.epub",
+    "archivo_epub": "001_EPUB/P/Pinker, Steven /Steven Pinker - El Instinto del lenguaje.epub",
     "idioma": "es",
     "paginas": 535
   },
@@ -29450,7 +29489,8 @@
     "portada": "portadas/2105.webp",
     "archivo_pdf": "P/Pinker, Steven /Steven Pinker - La tabla rasa.pdf",
     "idioma": "es",
-    "paginas": 716
+    "paginas": 716,
+    "archivo_epub": "001_EPUB/P/Pinker, Steven /Steven Pinker - La tabla rasa.epub"
   },
   {
     "id": 2106,
@@ -29883,7 +29923,8 @@
     "portada": "portadas/2136.webp",
     "archivo_pdf": "P/Platon/La_Republica-Platon.pdf",
     "idioma": "es",
-    "paginas": 940
+    "paginas": 940,
+    "archivo_epub": "001_EPUB/P/Platon/La_Republica-Platon.epub"
   },
   {
     "id": 2137,
@@ -30982,7 +31023,8 @@
     "portada": "portadas/2213.webp",
     "archivo_pdf": "P/Pérez-Reverte, Arturo/Ojos azules - Arturo Perez-Reverte.pdf",
     "idioma": "es",
-    "paginas": 28
+    "paginas": 28,
+    "archivo_epub": "001_EPUB/P/Pérez-Reverte, Arturo/Ojos azules - Arturo Perez-Reverte.epub"
   },
   {
     "id": 2214,
@@ -31293,7 +31335,8 @@
     "portada": "portadas/2235.webp",
     "archivo_pdf": "Q/Quiroga, Horacio/La_gallina_degollada-Horacio_Quiroga.pdf",
     "idioma": "es",
-    "paginas": 12
+    "paginas": 12,
+    "archivo_epub": "001_EPUB/Q/Quiroga, Horacio/La_gallina_degollada-Horacio_Quiroga.epub"
   },
   {
     "id": 2236,
@@ -31306,7 +31349,8 @@
     "portada": "portadas/2236.webp",
     "archivo_pdf": "Q/Quiroga, Horacio/Los_destiladores_de_naranja-Horacio_Quiroga.pdf",
     "idioma": "es",
-    "paginas": 17
+    "paginas": 17,
+    "archivo_epub": "001_EPUB/Q/Quiroga, Horacio/Los_destiladores_de_naranja-Horacio_Quiroga.epub"
   },
   {
     "id": 2237,
@@ -31768,7 +31812,8 @@
     "portada": "portadas/2267.webp",
     "archivo_pdf": "R/Rousseau, Jean-Jacques/El_contrato_social-Jean-Jacques_Rousseau.pdf",
     "idioma": "es",
-    "paginas": 133
+    "paginas": 133,
+    "archivo_epub": "001_EPUB/R/Rousseau, Jean-Jacques/El_contrato_social-Jean-Jacques_Rousseau.epub"
   },
   {
     "id": 2268,
@@ -31809,7 +31854,8 @@
     "portada": "portadas/2270.webp",
     "archivo_pdf": "R/Rousseau, Jean-Jacques/La_desigualdad_entre_los_hombres-Jean-Jacques_Rousseau.pdf",
     "idioma": "es",
-    "paginas": 49
+    "paginas": 49,
+    "archivo_epub": "001_EPUB/R/Rousseau, Jean-Jacques/La_desigualdad_entre_los_hombres-Jean-Jacques_Rousseau.epub"
   },
   {
     "id": 2271,
@@ -32833,7 +32879,8 @@
     "portada": "portadas/2336.webp",
     "archivo_pdf": "S/Sade, Marques de/Los_120_dias_de_Sodoma-Marques_de_Sade.pdf",
     "idioma": "es",
-    "paginas": 319
+    "paginas": 319,
+    "archivo_epub": "001_EPUB/S/Sade, Marques de/Los_120_dias_de_Sodoma-Marques_de_Sade.epub"
   },
   {
     "id": 2337,
@@ -32901,7 +32948,7 @@
     "pdf": "https://drive.google.com/file/d/16pcQmtMbBkTyxjfyzNZYUImbT5oBLxup/preview",
     "portada": "portadas/2341.webp",
     "archivo_pdf": "S/Sagan, Carl /Carl Sagan - El cerebro de Broca.pdf",
-    "archivo_epub": "001_EPUB/S/Sagan, Carl /Carl Sagan - El mundo y sus Demonios.epub",
+    "archivo_epub": "001_EPUB/S/Sagan, Carl /Carl Sagan - El cerebro de Broca.epub",
     "idioma": "es",
     "paginas": 399
   },
@@ -32916,7 +32963,8 @@
     "portada": "portadas/2342.webp",
     "archivo_pdf": "S/Sagan, Carl /Carl Sagan - El mundo y sus Demonios.pdf",
     "idioma": "es",
-    "paginas": 440
+    "paginas": 440,
+    "archivo_epub": "001_EPUB/S/Sagan, Carl /Carl Sagan - El mundo y sus Demonios.epub"
   },
   {
     "id": 2343,
@@ -32929,7 +32977,8 @@
     "portada": "portadas/2343.webp",
     "archivo_pdf": "S/Sagan, Carl /Carl Sagan - Un punto Azul Pálido.pdf",
     "idioma": "es",
-    "paginas": 251
+    "paginas": 251,
+    "archivo_epub": "001_EPUB/S/Sagan, Carl /Carl Sagan - Un punto Azul Pálido.epub"
   },
   {
     "id": 2344,
@@ -32984,7 +33033,8 @@
     "portada": "portadas/2347.webp",
     "archivo_pdf": "S/Salgari, Emilio/El_capitan_tormenta-Emilio_Salgari.pdf",
     "idioma": "es",
-    "paginas": 154
+    "paginas": 154,
+    "archivo_epub": "001_EPUB/S/Salgari, Emilio/El_capitan_tormenta-Emilio_Salgari.epub"
   },
   {
     "id": 2348,
@@ -33556,7 +33606,7 @@
     "pdf": "https://drive.google.com/file/d/1yEQP2kgWpB9wNTQYEOjwgrGbGi9v7XoN/preview",
     "portada": "portadas/2392.webp",
     "archivo_pdf": "S/Singer, Peter /Peter Singer - Repensar la vida y la muerte - El derrumbe de nuestra ética profesional - Ediciones Paidos Iberica (1997).pdf",
-    "archivo_epub": "001_EPUB/S/Singer, Peter /Peter Singer - Una izquierda darwiniana - Escaneo.epub",
+    "archivo_epub": "001_EPUB/S/Singer, Peter /Peter Singer - Repensar la vida y la muerte - El derrumbe de nuestra ética profesional - Ediciones Paidos Iberica (1997).epub",
     "idioma": "es",
     "paginas": 125
   },
@@ -33571,7 +33621,8 @@
     "portada": "portadas/2393.webp",
     "archivo_pdf": "S/Singer, Peter /Peter Singer - Una izquierda darwiniana - Escaneo.pdf",
     "idioma": "es",
-    "paginas": 51
+    "paginas": 51,
+    "archivo_epub": "001_EPUB/S/Singer, Peter /Peter Singer - Una izquierda darwiniana - Escaneo.epub"
   },
   {
     "id": 2394,
@@ -33626,7 +33677,8 @@
     "portada": "portadas/2397.webp",
     "archivo_pdf": "S/Sofocles/Edipo_Rey-Sofocles.pdf",
     "idioma": "es",
-    "paginas": 46
+    "paginas": 46,
+    "archivo_epub": "001_EPUB/S/Sofocles/Edipo_Rey-Sofocles.epub"
   },
   {
     "id": 2398,
@@ -36443,7 +36495,8 @@
     "portada": "portadas/2604.webp",
     "archivo_pdf": "V/Vargas Llosa, Mario/Israel_Palestina - Mario Vargas Llosa.pdf",
     "idioma": "es",
-    "paginas": 131
+    "paginas": 131,
+    "archivo_epub": "001_EPUB/V/Vargas Llosa, Mario/Israel_Palestina - Mario Vargas Llosa.epub"
   },
   {
     "id": 2605,
@@ -36820,7 +36873,8 @@
     "portada": "portadas/2631.webp",
     "archivo_pdf": "V/Verne, Julio/Maravillosas_aventuras_de_Antifer-Verne_Julio.pdf",
     "idioma": "es",
-    "paginas": 276
+    "paginas": 276,
+    "archivo_epub": "001_EPUB/V/Verne, Julio/Maravillosas_aventuras_de_Antifer-Verne_Julio.epub"
   },
   {
     "id": 2632,
@@ -37532,7 +37586,8 @@
     "portada": "portadas/2684.webp",
     "archivo_pdf": "W/Wilde, Oscar/La_importancia_de_llamarse_Ernesto-Wilde_Oscar.pdf",
     "idioma": "es",
-    "paginas": 56
+    "paginas": 56,
+    "archivo_epub": "001_EPUB/W/Wilde, Oscar/La_importancia_de_llamarse_Ernesto-Wilde_Oscar.epub"
   },
   {
     "id": 2685,
@@ -40352,7 +40407,8 @@
     "portada": "portadas/2890.webp",
     "archivo_pdf": "M/Milton, John/Paraiso_Perdido-Milton_John.pdf",
     "idioma": "es",
-    "paginas": 114
+    "paginas": 114,
+    "archivo_epub": "001_EPUB/M/Milton, John/Paraiso_Perdido-Milton_John.epub"
   },
   {
     "id": 2891,
@@ -40493,7 +40549,8 @@
     "portada": "portadas/2904.webp",
     "archivo_pdf": "L/London, Jack/La_peste_escarlata-Jack_London.pdf",
     "idioma": "es",
-    "paginas": 40
+    "paginas": 40,
+    "archivo_epub": "001_EPUB/L/London, Jack/La_peste_escarlata-Jack_London.epub"
   },
   {
     "id": 2905,
@@ -40867,7 +40924,8 @@
     "portada": "portadas/2965.webp",
     "archivo_pdf": "K/Kafka, Franz/Ante_la_Ley-Kafka_Franz.pdf",
     "idioma": "es",
-    "paginas": 2
+    "paginas": 2,
+    "archivo_epub": "001_EPUB/K/Kafka, Franz/Ante_la_Ley-Kafka_Franz.epub"
   },
   {
     "id": 2979,
@@ -40918,7 +40976,8 @@
     "portada": "portadas/2990.webp",
     "archivo_pdf": "A/ALVAREZ, MAXIMILIANO/CONTAR_LA_PLATA-MAXIMILIANO_ALVAREZ.pdf",
     "idioma": "es",
-    "paginas": 146
+    "paginas": 146,
+    "archivo_epub": "001_EPUB/A/ALVAREZ, MAXIMILIANO/CONTAR_LA_PLATA-MAXIMILIANO_ALVAREZ.epub"
   },
   {
     "id": 2991,
@@ -40973,7 +41032,8 @@
     "portada": "portadas/2999.webp",
     "archivo_pdf": "S/Seo, Hiroshi/Ubunchu_3-Seo_Hiroshi.pdf",
     "idioma": "es",
-    "paginas": 12
+    "paginas": 12,
+    "archivo_epub": "001_EPUB/S/Seo, Hiroshi/Ubunchu_3-Seo_Hiroshi.epub"
   },
   {
     "id": 3002,
@@ -41088,7 +41148,8 @@
     "portada": "portadas/3020.webp",
     "archivo_pdf": "T/Twain, Mark/El_forastero_misterioso-Twain_Mark.pdf",
     "idioma": "es",
-    "paginas": 54
+    "paginas": 54,
+    "archivo_epub": "001_EPUB/T/Twain, Mark/El_forastero_misterioso-Twain_Mark.epub"
   },
   {
     "titulo": "El arte de amar",
