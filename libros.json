@@ -1600,17 +1600,6 @@
     "paginas": 246
   },
   {
-    "id": 116,
-    "titulo": "Bovedas de acero (trad. Luis G. Prado)",
-    "autor": "Isaac Asimov",
-    "anio": 1954,
-    "genero": "Ciencia Ficción",
-    "descripcion": "Un detective humano y un robot deben colaborar para resolver un asesinato en una Tierra superpoblada.",
-    "pdf": "https://drive.google.com/file/d/18LKoitzpYULlzxY3GUYBP1ri6zPT2WJT/preview",
-    "portada": "portadas/116.webp",
-    "idioma": "es"
-  },
-  {
     "id": 117,
     "titulo": "Bovedas de acero",
     "autor": "Isaac Asimov",
@@ -1965,17 +1954,6 @@
     "paginas": 270
   },
   {
-    "id": 142,
-    "titulo": "El fin de la eternidad (trad. Miguel Lopez",
-    "autor": "Isaac Asimov",
-    "anio": 1955,
-    "genero": "Ciencia Ficción",
-    "descripcion": "Una organización que controla el tiempo se ve amenazada por una paradoja y un amor prohibido.",
-    "pdf": "https://drive.google.com/file/d/1GqC531-xJ_a2h-aKIBlIsrYNDYZ3hW7J/preview",
-    "portada": "portadas/142.webp",
-    "idioma": "es"
-  },
-  {
     "id": 143,
     "titulo": "El fin de la eternidad",
     "autor": "Isaac Asimov",
@@ -2016,17 +1994,6 @@
     "archivo_epub": "001_EPUB/A/Asimov, Isaac/El hombre bicentenario - Isaac Asimov.epub",
     "idioma": "es",
     "paginas": 66
-  },
-  {
-    "id": 146,
-    "titulo": "El hombre del bicentenario",
-    "autor": "Isaac Asimov",
-    "anio": 1976,
-    "genero": "Ciencia Ficción",
-    "descripcion": "Novela que expande la historia del robot Andrew Martin y su búsqueda de la mortalidad.",
-    "pdf": "https://drive.google.com/file/d/1b9K_jXRIXSDDs4PaNm5fGY0lGTjt6CXY/preview",
-    "portada": "portadas/146.webp",
-    "idioma": "es"
   },
   {
     "id": 147,
@@ -2922,17 +2889,6 @@
     "archivo_epub": "001_EPUB/A/Asimov, Isaac/Los piratas de los asteroides - Isaac Asimov.epub",
     "idioma": "es",
     "paginas": 151
-  },
-  {
-    "id": 211,
-    "titulo": "Los propios dioses (trad fact. ideas)",
-    "autor": "Isaac Asimov",
-    "anio": 1972,
-    "genero": "Ciencia Ficción",
-    "descripcion": "Novela sobre el contacto con una dimensión paralela y las consecuencias de obtener energía gratuita.",
-    "pdf": "https://drive.google.com/file/d/1kncf-1TGiOYMnajeY30SKuL7G6NhEtZa/preview",
-    "portada": "portadas/211.webp",
-    "idioma": "es"
   },
   {
     "id": 212,
@@ -5515,17 +5471,6 @@
     "archivo_epub": "001_EPUB/C/C. Clarke, Arthur/La luna de diamante - Arthur C. Clarke.epub",
     "idioma": "es",
     "paginas": 281
-  },
-  {
-    "id": 393,
-    "titulo": "La medicion del Universo",
-    "autor": "Arthur C. Clarke",
-    "anio": 1983,
-    "genero": "Ciencia Ficción",
-    "descripcion": "Relatos que giran en torno a la escala del cosmos y los intentos humanos por comprenderla.",
-    "pdf": "https://drive.google.com/file/d/1HYiaM09OrLcK3aeFexhi0jItlJ_x8Pu6/preview",
-    "portada": "portadas/393.webp",
-    "idioma": "es"
   },
   {
     "id": 394,
@@ -21715,7 +21660,8 @@
     "pdf": "https://drive.google.com/file/d/1EiAOZxHsTaL1PG33w1OZsBxxcCBenwSD/preview",
     "portada": "portadas/1549.webp",
     "idioma": "es",
-    "archivo_epub": "001_EPUB/K/Kafka, Franz/El_desaparecido_America-Kafka_Franz.epub"
+    "archivo_epub": "001_EPUB/K/Kafka, Franz/El_desaparecido_America-Kafka_Franz.epub",
+    "archivo_pdf": "K/Kafka, Franz/El_desaparecido_America-Kafka_Franz.pdf"
   },
   {
     "id": 1550,
@@ -27473,7 +27419,8 @@
       "nombre": "1Q84",
       "orden": 2
     },
-    "idioma": "es"
+    "idioma": "es",
+    "archivo_pdf": "M/Murakami, Haruki/1Q84 - (Libro 3) - Haruki Murakami.pdf"
   },
   {
     "id": 1962,
@@ -27489,7 +27436,8 @@
       "orden": 1
     },
     "idioma": "es",
-    "archivo_epub": "001_EPUB/M/Murakami, Haruki/1Q84 - (Libros 1 y 2) - Haruki Murakami.epub"
+    "archivo_epub": "001_EPUB/M/Murakami, Haruki/1Q84 - (Libros 1 y 2) - Haruki Murakami.epub",
+    "archivo_pdf": "M/Murakami, Haruki/1Q84 - (Libros 1 y 2) - Haruki Murakami.pdf"
   },
   {
     "id": 1963,
@@ -40390,17 +40338,6 @@
     "paginas": 400
   },
   {
-    "id": 2881,
-    "titulo": "El sí de las niñas",
-    "autor": "Leandro Fernández de Moratín",
-    "anio": null,
-    "genero": "Novela",
-    "descripcion": "",
-    "portada": "",
-    "archivo_pdf": "F/Fernandez de Moratin, Leandro/El si de las ninas - Leandro Fernandez de Moratin.pdf",
-    "idioma": "es"
-  },
-  {
     "id": 2882,
     "titulo": "La vida de Pi",
     "autor": "Yann Martel",
@@ -40723,17 +40660,6 @@
     "archivo_epub": "001_EPUB/C/Chiang, Ted/La historia de tu vida - Ted Chiang.epub",
     "idioma": "es",
     "paginas": 341
-  },
-  {
-    "id": 2929,
-    "titulo": "Retratos de una isla",
-    "autor": "Manuel Cubero Urbano",
-    "anio": null,
-    "genero": "Novela",
-    "descripcion": "",
-    "portada": "",
-    "archivo_pdf": "C/Cubero Urbano, Manuel/Retratos de una isla - Manuel Cubero Urbano.pdf",
-    "idioma": "es"
   },
   {
     "id": 2933,
